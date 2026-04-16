@@ -1,0 +1,34 @@
+{%extends "departamentos/index.html"%}
+
+
+{% block titulo%}<title>Detalle Departamento</title>{% endblock %}
+
+{%block cartas%} {%endblock%}
+{%block contenido %}
+    <div class="container d-flex justify-content-center align-items-center" style="height: 80vh;">
+
+        <div class="card p-5 text-center" style="width: 400px;">
+            
+            <h2 class="mb-4">Detalle del Departamento</h2>
+
+            <p><strong>Número:</strong> {{ departamento.nro_departamento }}</p>
+            <p><strong>Nombre:</strong> {{ departamento.nombre }}</p>
+            <p><strong>Email:</strong> {{ departamento.email_dpto }}</p>
+            <p><strong>Empleados:</strong> {{ departamento.nro_empleados }}</p>
+            <p><strong>Fecha creación:</strong> {{ departamento.fecha_de_creacion }}</p>
+
+            <!-- BOTONES -->
+            <div class="mt-4 d-flex justify-content-between">
+                <a href="{% url 'departamentos_list' %}" class="btn btn-custom">
+                    Volver
+                </a>
+
+                <a href="{% url 'home' %}" class="btn btn-custom">
+                    Inicio
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+{%endblock%}

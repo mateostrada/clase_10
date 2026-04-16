@@ -1,0 +1,42 @@
+{%extends "departamentos/index.html"%}
+
+{%block titulo%}<title>crear departamento</title>{%endblock%}
+
+{%block cartas%} {%endblock%}
+
+
+{% block contenido %}
+
+    <div class="container mt-5">
+        <div class="card p-4 shadow">
+            <h2 class="mb-4">Crear Departamento Médico</h2>
+
+            <form method="POST">
+                {% csrf_token %}
+
+                <div class="mb-3">
+                    <label>Nombre</label>
+                    {{ form.nombre }}
+                </div>
+
+                <div class="mb-3">
+                    <label>N° Departamento</label>
+                    {{ form.nro_departamento }}
+                </div>
+
+                <div class="mb-3">
+                    <label>Email</label>
+                    {{ form.email_dpto }}
+                </div>
+
+                <div class="mb-3">
+                    <label>N° Empleados</label>
+                    {{ form.nro_empleados }}
+                </div>
+
+                <button type="submit" class="btn btn-custom">Guardar</button>
+            </form>
+        </div>
+    </div>
+
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "departamentos/index.html" %}
+
+{% block contenido %}
+<div class="container mt-5">
+
+    <h1 class="text-center mb-4">Bienvenido al Sistema del Hospital</h1>
+    <p class="text-center mb-5">Gestión de departamentos, médicos y pacientes</p>
+
+    <div class="row text-center">
+
+        <!-- DEPARTAMENTOS -->
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h3>Departamentos</h3>
+                <p>Administrar áreas médicas</p>
+                <a href="{% url 'departamentos_list' %}" class="btn btn-custom">Ver más</a>
+            </div>
+        </div>
+
+        <!-- MEDICOS -->
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h3>Médicos</h3>
+                <p>Gestión del personal</p>
+                <a href="#" class="btn btn-custom">Ver más</a>
+            </div>
+        </div>
+
+        <!-- PACIENTES -->
+        <div class="col-md-4">
+            <div class="card p-4">
+                <h3>Pacientes</h3>
+                <p>Registro y seguimiento</p>
+                <a href="#" class="btn btn-custom">Ver más</a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+{% endblock %}
